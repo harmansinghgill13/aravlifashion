@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!api/|images/|videos/|_next/|_static/|[\\w-]+\\.\\w+).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "cleanUrls": true
+}

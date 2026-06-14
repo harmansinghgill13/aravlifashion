@@ -1,0 +1,6 @@
+{
+  "name": "Aravli Events",
+  "description": "Elite event management, fashion shows, and spiritual festival productions website across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
